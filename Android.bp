@@ -4,7 +4,6 @@
 
 soong_namespace {
     imports: [
-        "device/realme/apollow",
         "hardware/mediatek",
         "hardware/mediatek/libmtkperf_client",
         "hardware/oplus",
@@ -3665,48 +3664,13 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "libbinder_ndk",
+                "libcutils",
                 "libhidlbase",
                 "libutils",
                 "liblog",
                 "libhardware",
-                "android.hardware.gnss-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.gnss@2.1-impl-mediatek",
-    owner: "realme",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.gnss@2.1-impl-mediatek.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libhidlbase",
-                "libhidltransport",
-                "libutils",
-                "android.hardware.gnss@1.0",
-                "android.hardware.gnss@1.1",
-                "android.hardware.gnss@2.0",
-                "android.hardware.gnss@2.1",
-                "android.hardware.gnss.measurement_corrections@1.0",
-                "android.hardware.gnss.measurement_corrections@1.1",
-                "android.hardware.gnss.visibility_control@1.0",
-                "libhardware",
+                "android.hardware.gnss-V4-ndk",
+                "vendor.mediatek.hardware.lbs-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -4108,6 +4072,40 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "vendor.mediatek.hardware.gnss-impl",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/vendor.mediatek.hardware.gnss-impl.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libcutils",
+                "libbinder_ndk",
+                "libhidlbase",
+                "libutils",
+                "liblog",
+                "libhardware",
+                "libhardware_legacy",
+                "vendor.mediatek.hardware.gnss-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.keymaster_attestation@1.1-impl",
     owner: "realme",
     strip: {
@@ -4312,39 +4310,6 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "lbs_hidl_service-impl",
-    owner: "realme",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/lbs_hidl_service-impl.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libbase",
-                "libhardware",
-                "libbinder",
-                "libhidlbase",
-                "libhidltransport",
-                "libutils",
-                "vendor.mediatek.hardware.lbs@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -10151,7 +10116,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmnl_mtk.so",
             ],
             shared_libs: [
-                "libcutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -13430,34 +13394,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "librpc",
-    owner: "realme",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/librpc.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libccci_util",
-                "libpower",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libsensor_custom",
     owner: "realme",
     strip: {
@@ -13777,34 +13713,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libviagpsrpc",
-    owner: "realme",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libviagpsrpc.so",
-            ],
-            shared_libs: [
-                "librpc",
-                "liblog",
-                "libcutils",
-                "libccci_util",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libviamipc-ril",
     owner: "realme",
     strip: {
@@ -13983,6 +13891,41 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     relative_install_path: "mt6833",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "mtk_lbs_service-impl",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mtk_lbs_service-impl.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libbase",
+                "libhardware",
+                "libbinder",
+                "libbinder_ndk",
+                "libutils",
+                "libmipc",
+                "libmtkrillog",
+                "libtrm",
+                "vendor.mediatek.hardware.lbs-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -14338,6 +14281,31 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "vendor.mediatek.hardware.gnss-V2-ndk",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.gnss-V2-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.keymaster_attestation@1.0",
     owner: "realme",
     strip: {
@@ -14382,6 +14350,31 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libutils",
                 "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.mediatek.hardware.lbs-V1-ndk",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.lbs-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -20340,27 +20333,18 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
+    name: "gnss-aosp.xml",
+    owner: "realme",
+    src: "proprietary/vendor/etc/vintf/manifest/gnss-aosp.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
     name: "gnss-mtk.xml",
     owner: "realme",
     src: "proprietary/vendor/etc/vintf/manifest/gnss-mtk.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "gnss@2.1-service-mtk.xml",
-    owner: "realme",
-    src: "proprietary/vendor/etc/vintf/manifest/gnss@2.1-service-mtk.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "lbs_hidl_service@1.0.xml",
-    owner: "realme",
-    src: "proprietary/vendor/etc/vintf/manifest/lbs_hidl_service@1.0.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -20379,6 +20363,15 @@ prebuilt_etc_xml {
     name: "manifest_media_c2_V1_2_default.xml",
     owner: "realme",
     src: "proprietary/vendor/etc/vintf/manifest/manifest_media_c2_V1_2_default.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "mtk_lbs_service.xml",
+    owner: "realme",
+    src: "proprietary/vendor/etc/vintf/manifest/mtk_lbs_service.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -20559,15 +20552,8 @@ cc_prebuilt_binary {
                 "libutils",
                 "liblog",
                 "libhardware",
-                "android.hardware.gnss@2.1",
-                "android.hardware.gnss@2.0",
-                "android.hardware.gnss@1.1",
-                "android.hardware.gnss@1.0",
-                "android.hardware.gnss.measurement_corrections@1.1",
-                "android.hardware.gnss.measurement_corrections@1.0",
-                "android.hardware.gnss.visibility_control@1.0",
-                "android.hardware.gnss-V1-ndk",
                 "android.hardware.gnss-impl-mediatek",
+                "vendor.mediatek.hardware.gnss-impl",
                 "libc++",
                 "libc",
                 "libm",
@@ -21198,40 +21184,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "lbs_hidl_service",
-    owner: "realme",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/lbs_hidl_service",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libbase",
-                "libhardware",
-                "libbinder",
-                "libhidlbase",
-                "libhidltransport",
-                "libutils",
-                "vendor.mediatek.hardware.lbs@1.0",
-                "lbs_hidl_service-impl",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "mcDriverDaemon",
     owner: "realme",
     target: {
@@ -21275,13 +21227,16 @@ cc_prebuilt_binary {
                 "liblog",
                 "libhardware",
                 "libladder",
+                "libmipc",
+                "libmtkrillog",
+                "libtrm",
                 "libDR",
+                "libbase",
                 "libutils",
-                "android.frameworks.sensorservice@1.0",
-                "android.hardware.sensors@1.0",
-                "libhidlbase",
-                "libhidltransport",
-                "android.hardware.sensors@1.0-convert-shared",
+                "android.frameworks.sensorservice-V1-ndk",
+                "android.hardware.sensors-V3-ndk",
+                "libbinder_ndk",
+                "libsensorndkbridge",
                 "libc++",
                 "libc",
                 "libm",
@@ -21310,7 +21265,42 @@ cc_prebuilt_binary {
                 "liblog",
                 "libutils",
                 "libandroid_net",
-                "libcrypto-v32",
+                "libcrypto",
+                "libexpat",
+                "libssl",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "mtk_lbs_service",
+    owner: "realme",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/mtk_lbs_service",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libbase",
+                "libhardware",
+                "libbinder",
+                "libutils",
+                "libbinder_ndk",
+                "vendor.mediatek.hardware.lbs-V1-ndk",
+                "mtk_lbs_service-impl",
                 "libc++",
                 "libc",
                 "libm",

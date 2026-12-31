@@ -30,7 +30,7 @@
   />
 
   <up_setting
-    ca_enable="true"
+    imsi_enable="true"
     tls_version="2"
     glonass_msa_enable="false"
     glonass_msb_enable="false"

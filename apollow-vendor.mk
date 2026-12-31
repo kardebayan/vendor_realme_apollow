@@ -169,6 +169,7 @@ PRODUCT_COPY_FILES += \
     vendor/realme/apollow/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml \
     vendor/realme/apollow/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_CT.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_CT.xml \
     vendor/realme/apollow/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Claro_Peru.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Claro_Peru.xml \
+    vendor/realme/apollow/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_DoCoMo.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_DoCoMo.xml \
     vendor/realme/apollow/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Entel_Peru.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Entel_Peru.xml \
     vendor/realme/apollow/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_KDDI.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_KDDI.xml \
     vendor/realme/apollow/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_QXWZ.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_QXWZ.xml \
@@ -201,8 +202,8 @@ PRODUCT_COPY_FILES += \
     vendor/realme/apollow/proprietary/vendor/etc/init/init.wlan_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wlan_drv.rc \
     vendor/realme/apollow/proprietary/vendor/etc/init/init.wmt_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wmt_drv.rc \
     vendor/realme/apollow/proprietary/vendor/etc/init/ipsec_mon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipsec_mon.rc \
-    vendor/realme/apollow/proprietary/vendor/etc/init/lbs_hidl_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lbs_hidl_service.rc \
     vendor/realme/apollow/proprietary/vendor/etc/init/mtk_agpsd_p.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_agpsd_p.rc \
+    vendor/realme/apollow/proprietary/vendor/etc/init/mtk_lbs_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_lbs_service.rc \
     vendor/realme/apollow/proprietary/vendor/etc/init/mtkrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkrild.rc \
     vendor/realme/apollow/proprietary/vendor/etc/init/muxreport.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/muxreport.rc \
     vendor/realme/apollow/proprietary/vendor/etc/init/netdagent.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netdagent.rc \
@@ -424,22 +425,6 @@ PRODUCT_COPY_FILES += \
     vendor/realme/apollow/proprietary/vendor/etc/seccomp_policy/mediacodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediacodec.policy \
     vendor/realme/apollow/proprietary/vendor/etc/seccomp_policy/mediaextractor.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediaextractor.policy \
     vendor/realme/apollow/proprietary/vendor/etc/seccomp_policy/mediaswcodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediaswcodec.policy \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/09127afb.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/09127afb.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/111e6273.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/111e6273.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/399e7759.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/399e7759.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/3ad48a91.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/3ad48a91.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/4469e942.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/4469e942.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/5d1ca92f.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/5d1ca92f.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/7651b327.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/7651b327.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/7999be0d.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/7999be0d.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/ab759f8c.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/ab759f8c.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/c542733d.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/c542733d.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/c90bc37d.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/c90bc37d.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/e7374c87.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/e7374c87.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/e99505d2.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/e99505d2.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/f336e3d1.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/f336e3d1.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/facacbc6.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/facacbc6.0 \
-    vendor/realme/apollow/proprietary/vendor/etc/security/cacerts_supl/facacbc6.1:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/facacbc6.1 \
     vendor/realme/apollow/proprietary/vendor/etc/slp_conf:$(TARGET_COPY_OUT_VENDOR)/etc/slp_conf \
     vendor/realme/apollow/proprietary/vendor/etc/vendor-apns-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vendor-apns-conf.xml \
     vendor/realme/apollow/proprietary/vendor/firmware/BT_FW.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/BT_FW.cfg \
@@ -554,7 +539,6 @@ PRODUCT_PACKAGES += \
     APUWareUtilsServer \
     android.hardware.camera.provider@2.6-impl-mediatek \
     android.hardware.gnss-impl-mediatek \
-    android.hardware.gnss@2.1-impl-mediatek \
     android.hardware.graphics.allocator@4.0-impl-mediatek \
     android.hardware.thermal@2.0-impl \
     gps.default \
@@ -565,12 +549,12 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.atms@1.0-impl \
     vendor.mediatek.hardware.camera.bgservice@1.1-impl \
     vendor.mediatek.hardware.camera.isphal@1.0-impl \
+    vendor.mediatek.hardware.gnss-impl \
     vendor.mediatek.hardware.keymaster_attestation@1.1-impl \
     vendor.mediatek.hardware.mms@1.6-impl \
     vendor.mediatek.hardware.nvram@1.1-impl \
     vendor.mediatek.hardware.pq@2.15-impl \
     vendor.mediatek.hardware.videotelephony@1.0-impl \
-    lbs_hidl_service-impl \
     lib3a.ae.core \
     lib3a.ae \
     lib3a.ae.stat \
@@ -841,7 +825,6 @@ PRODUCT_PACKAGES += \
     libratconfig \
     librgbwlightsensor \
     librilfusion \
-    librpc \
     libsensor_custom \
     libsfplugin_ccodec_utils-v31 \
     libstagefright_bufferqueue_helper-v33 \
@@ -853,13 +836,13 @@ PRODUCT_PACKAGES += \
     libudf \
     liburee_meta_drmkeyinstall \
     libvia-ril \
-    libviagpsrpc \
     libviamipc-ril \
     libvpu \
     libwpfa \
     libwvhidl \
     libwvdrmengine \
     libnir_neon_driver \
+    mtk_lbs_service-impl \
     libmtkcam_streaminfo_plugin-p1stt \
     soter_attk_provision \
     vendor.mediatek.hardware.apuware.utils@2.0 \
@@ -872,8 +855,10 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.postproc@1.0 \
     vendor.mediatek.hardware.camera.security@1.0 \
     vendor.mediatek.hardware.composer_ext@1.0 \
+    vendor.mediatek.hardware.gnss-V2-ndk \
     vendor.mediatek.hardware.keymaster_attestation@1.0 \
     vendor.mediatek.hardware.keymaster_attestation@1.1 \
+    vendor.mediatek.hardware.lbs-V1-ndk \
     vendor.mediatek.hardware.mmagent@1.1 \
     vendor.mediatek.hardware.mms@1.6 \
     vendor.mediatek.hardware.nvram@1.0 \
@@ -1095,11 +1080,11 @@ PRODUCT_PACKAGES += \
     mediatek-telephony-base \
     mediatek-ims-extension-plugin \
     android.hardware.neuralnetworks@1.3-service-mtk-gpu.xml \
+    gnss-aosp.xml \
     gnss-mtk.xml \
-    gnss@2.1-service-mtk.xml \
-    lbs_hidl_service@1.0.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
     manifest_media_c2_V1_2_default.xml \
+    mtk_lbs_service.xml \
     manifest_oplusSensor.xml \
     manifest_oplus_charger.xml \
     manifest_oplus_cryptoeng.xml \
@@ -1126,10 +1111,10 @@ PRODUCT_PACKAGES += \
     vendor.trustonic.tee@1.1-service \
     vtservice_hidl \
     ipsec_mon \
-    lbs_hidl_service \
     mcDriverDaemon \
     mnld \
     mtk_agpsd \
+    mtk_lbs_service \
     muxreport \
     netdagent \
     nvram_daemon \

@@ -16,6 +16,8 @@
 
   <agps_setting
     ignore_si_for_e911="true"
+    ignore_emergency_ext_secs_from_framework="true"
+    emergency_ext_secs="300"
   />
 
   <gnss_setting
@@ -25,10 +27,20 @@
   />
 
   <up_setting
+    msa_enable="false"
+    imsi_enable="true"
     ca_enable="true"
     qop_delay="5"
     force_otdoa_assist_req="true"
-    aosp_pos_mode_enable="true"
+    pref_method="2"
+    operation_mode="2"
+    privacy_override_mode="4"
+    dedicated_apn_enable="true"
+  />
+
+  <cp_setting
+    cp_gvc_enable="true"
+    reject_non911_nilr_enable="true"
   />
 
 </mtk_agps_profiles>
